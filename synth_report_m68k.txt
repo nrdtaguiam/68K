@@ -1,0 +1,77 @@
+
+7. Printing statistics.
+
+=== data_alu_16bit ===
+
+   Number of wires:                417
+   Number of wire bits:            464
+   Number of public wires:           8
+   Number of public wire bits:      55
+   Number of ports:                  8
+   Number of port bits:             55
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                428
+     sky130_fd_sc_hd__and2_1        21
+     sky130_fd_sc_hd__inv_1         25
+     sky130_fd_sc_hd__nand2_1      168
+     sky130_fd_sc_hd__nor2_1       179
+     sky130_fd_sc_hd__or2_1         15
+     sky130_fd_sc_hd__xor2_1        20
+
+   Chip area for module '\data_alu_16bit': 879.000000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== m68k_core ===
+
+   Number of wires:               1660
+   Number of wire bits:           2313
+   Number of public wires:          40
+   Number of public wire bits:     693
+   Number of ports:                 12
+   Number of port bits:            235
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1902
+     data_alu_16bit                  1
+     sky130_fd_sc_hd__and2_1       232
+     sky130_fd_sc_hd__dfxtp_1      247
+     sky130_fd_sc_hd__inv_1         22
+     sky130_fd_sc_hd__nand2_1      897
+     sky130_fd_sc_hd__nor2_1       461
+     sky130_fd_sc_hd__or2_1         38
+     sky130_fd_sc_hd__xor2_1         4
+
+   Area for cell type \data_alu_16bit is unknown!
+
+   Chip area for module '\m68k_core': 5403.000000
+     of which used for sequential elements: 1976.000000 (36.57%)
+
+=== design hierarchy ===
+
+   m68k_core                         1
+     data_alu_16bit                  1
+
+   Number of wires:               2077
+   Number of wire bits:           2777
+   Number of public wires:          48
+   Number of public wire bits:     748
+   Number of ports:                 20
+   Number of port bits:            290
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2329
+     sky130_fd_sc_hd__and2_1       253
+     sky130_fd_sc_hd__dfxtp_1      247
+     sky130_fd_sc_hd__inv_1         47
+     sky130_fd_sc_hd__nand2_1     1065
+     sky130_fd_sc_hd__nor2_1       640
+     sky130_fd_sc_hd__or2_1         53
+     sky130_fd_sc_hd__xor2_1        24
+
+   Chip area for top module '\m68k_core': 6282.000000
+     of which used for sequential elements: 0.000000 (0.00%)
+

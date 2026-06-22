@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-properties>
+ <properties>
+  <frame-color>#c0a0ff</frame-color>
+  <fill-color>#e0c0ff</fill-color>
+  <fill-pattern>11</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>1/0 - NWELL</name>
+  <source>1/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#ffb080</frame-color>
+  <fill-color>#ffd0b0</fill-color>
+  <fill-pattern>5</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>2/0 - PDIFF</name>
+  <source>2/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#80ff80</frame-color>
+  <fill-color>#b0ffb0</fill-color>
+  <fill-pattern>5</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>3/0 - NDIFF</name>
+  <source>3/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#ff8080</frame-color>
+  <fill-color>#ffb0b0</fill-color>
+  <fill-pattern>9</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>4/0 - POLY</name>
+  <source>4/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#ffff80</frame-color>
+  <fill-color>#ffffd0</fill-color>
+  <fill-pattern>1</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>5/0 - CONTACT</name>
+  <source>5/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#80a0ff</frame-color>
+  <fill-color>#b0c0ff</fill-color>
+  <fill-pattern>1</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>6/0 - METAL1</name>
+  <source>6/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#ff80ff</frame-color>
+  <fill-color>#ffc0ff</fill-color>
+  <fill-pattern>1</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>7/0 - VIA1</name>
+  <source>7/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#00c0c0</frame-color>
+  <fill-color>#80ffff</fill-color>
+  <fill-pattern>1</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>8/0 - METAL2</name>
+  <source>8/0@1</source>
+ </properties>
+ <properties>
+  <frame-color>#c0c0c0</frame-color>
+  <fill-color>#e0e0e0</fill-color>
+  <fill-pattern>0</fill-pattern>
+  <visible>true</visible>
+  <valid>true</valid>
+  <name>9/0 - BOUNDARY</name>
+  <source>9/0@1</source>
+ </properties>
+</layer-properties>

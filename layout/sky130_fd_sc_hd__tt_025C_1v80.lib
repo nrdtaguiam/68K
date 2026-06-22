@@ -1,0 +1,56 @@
+library(sky130_fd_sc_hd__tt_025C_1v80) {
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  pulling_resistance_unit : "1kohm";
+  leakage_power_unit : "1nW";
+  capacitive_load_unit(1,pf);
+
+  cell(sky130_fd_sc_hd__buf_1) {
+    area : 1.5;
+    pin(A) { direction : input; }
+    pin(X) { direction : output; function : "A"; }
+  }
+  cell(sky130_fd_sc_hd__inv_1) {
+    area : 1.0;
+    pin(A) { direction : input; }
+    pin(Y) { direction : output; function : "A'"; }
+  }
+  cell(sky130_fd_sc_hd__nand2_1) {
+    area : 2.0;
+    pin(A) { direction : input; }
+    pin(B) { direction : input; }
+    pin(Y) { direction : output; function : "(A*B)'"; }
+  }
+  cell(sky130_fd_sc_hd__nor2_1) {
+    area : 2.0;
+    pin(A) { direction : input; }
+    pin(B) { direction : input; }
+    pin(Y) { direction : output; function : "(A+B)'"; }
+  }
+  cell(sky130_fd_sc_hd__and2_1) {
+    area : 2.5;
+    pin(A) { direction : input; }
+    pin(B) { direction : input; }
+    pin(X) { direction : output; function : "(A*B)"; }
+  }
+  cell(sky130_fd_sc_hd__or2_1) {
+    area : 2.5;
+    pin(A) { direction : input; }
+    pin(B) { direction : input; }
+    pin(X) { direction : output; function : "(A+B)"; }
+  }
+  cell(sky130_fd_sc_hd__xor2_1) {
+    area : 3.5;
+    pin(A) { direction : input; }
+    pin(B) { direction : input; }
+    pin(X) { direction : output; function : "(A^B)"; }
+  }
+  cell(sky130_fd_sc_hd__dfxtp_1) {
+    area : 8.0;
+    ff(IQ, IQN) { clocked_on : "CLK"; next_state : "D"; }
+    pin(CLK) { direction : input; clocked_on : "CLK"; }
+    pin(D) { direction : input; }
+    pin(Q) { direction : output; function : "IQ"; }
+  }
+}

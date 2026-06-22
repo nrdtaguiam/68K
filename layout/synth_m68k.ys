@@ -1,0 +1,27 @@
+# Yosys synthesis script for m68k_core
+# Run: yosys -s layout/synth_m68k.ys
+
+# 1. Read Verilog Design Sources
+read_verilog src/m68k_core.v
+
+# 2. Elaborate design hierarchy
+hierarchy -check -top m68k_core
+
+# 3. High-level synthesis (coarse-grain optimization)
+synth -top m68k_core
+
+# 4. Map D-type Flip-Flops to SkyWater 130nm library cells
+dfflibmap -liberty layout/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# 5. Map combinational logic to SkyWater 130nm library gates using ABC
+abc -liberty layout/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# 6. Clean up and optimize design
+clean
+opt
+
+# 7. Print Area & Gate-Count Reports
+tee -o synth_report_m68k.txt stat -liberty layout/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# 8. Output structural Gate-Level Netlist (GLN)
+write_verilog -noattr synth_output_m68k.v
